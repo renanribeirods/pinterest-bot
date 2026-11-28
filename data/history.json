@@ -1044,6 +1044,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737611974277/",
       "title": "Personal Finance Sub Plans for High School That Run Themselves While You're Out",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/55262f45cfd4_c1_v0_ai.jpg"
+    },
+    {
+      "product_id": "2c49db3b1c8d",
+      "variant_id": "2c49db3b1c8d:c0:v1",
+      "published_at": "2026-11-28T20:07:48.978262+00:00",
+      "platform": "etsy",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737611984458",
+      "pin_url": "https://www.pinterest.com/pin/982347737611984458/",
+      "title": "Semester Planner Printable Undated | Aesthetic Academic Planner for College and High School",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/2c49db3b1c8d_c0_v1_ai.jpg"
     }
   ],
   "products": {
@@ -1455,12 +1467,13 @@
       "failures": 0
     },
     "2c49db3b1c8d": {
-      "posts": 1,
+      "posts": 2,
       "cycle": 0,
       "variants_used": [
-        0
+        0,
+        1
       ],
-      "last_posted": "2026-11-26T13:13:50.003393+00:00",
+      "last_posted": "2026-11-28T20:07:48.978262+00:00",
       "failures": 0
     },
     "89daa42ddf8d": {
