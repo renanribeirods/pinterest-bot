@@ -1068,6 +1068,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737611988963/",
       "title": "Personal Finance Sub Plans for Thanksgiving Week: Paying for College & Student Loans",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/9be3c322af11_c0_v0_ai.jpg"
+    },
+    {
+      "product_id": "f87134e30bd5",
+      "variant_id": "f87134e30bd5:c1:v2",
+      "published_at": "2026-11-29T08:43:06.897164+00:00",
+      "platform": "tes",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737611999922",
+      "pin_url": "https://www.pinterest.com/pin/982347737611999922/",
+      "title": "5 Ways to Revise Macbeth for AQA GCSE with Mock Essay Lessons",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/f87134e30bd5_c1_v2_ai.jpg"
     }
   ],
   "products": {
@@ -1140,14 +1152,12 @@
       "failures": 0
     },
     "f87134e30bd5": {
-      "posts": 3,
-      "cycle": 0,
+      "posts": 4,
+      "cycle": 1,
       "variants_used": [
-        0,
-        1,
         2
       ],
-      "last_posted": "2026-11-18T20:32:48.571209+00:00",
+      "last_posted": "2026-11-29T08:43:06.897164+00:00",
       "failures": 0
     },
     "556e59cf52f9": {
