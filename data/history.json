@@ -1104,6 +1104,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612016323/",
       "title": "No-Prep ELA Lessons for November: Email Etiquette and Capitalization Unit for Grades 6-9",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/b6f508b6d772_c0_v2_ai.jpg"
+    },
+    {
+      "product_id": "ce4b1f06c1f2",
+      "variant_id": "ce4b1f06c1f2:c1:v0",
+      "published_at": "2026-11-29T23:28:44.259822+00:00",
+      "platform": "etsy",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612020248",
+      "pin_url": "https://www.pinterest.com/pin/982347737612020248/",
+      "title": "Tax Organizer Printable for Freelancers: Get Organized Before the Year-End Rush",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/ce4b1f06c1f2_c1_v0_ai.jpg"
     }
   ],
   "products": {
@@ -1374,12 +1386,13 @@
       "failures": 0
     },
     "ce4b1f06c1f2": {
-      "posts": 4,
+      "posts": 5,
       "cycle": 1,
       "variants_used": [
-        2
+        2,
+        0
       ],
-      "last_posted": "2026-11-15T18:56:42.297106+00:00",
+      "last_posted": "2026-11-29T23:28:44.259822+00:00",
       "failures": 0
     },
     "704870e3369d": {
