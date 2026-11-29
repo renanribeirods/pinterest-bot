@@ -1092,6 +1092,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612005046/",
       "title": "Thanksgiving Week Sub Plans: No Prep Personal Finance Lessons on Paychecks and Taxes, Grades 9-12",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/837d8185a75b_c1_v2_ai.jpg"
+    },
+    {
+      "product_id": "b6f508b6d772",
+      "variant_id": "b6f508b6d772:c0:v2",
+      "published_at": "2026-11-29T20:29:43.131592+00:00",
+      "platform": "tpt",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612016323",
+      "pin_url": "https://www.pinterest.com/pin/982347737612016323/",
+      "title": "No-Prep ELA Lessons for November: Email Etiquette and Capitalization Unit for Grades 6-9",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/b6f508b6d772_c0_v2_ai.jpg"
     }
   ],
   "products": {
@@ -1213,12 +1225,13 @@
       "failures": 0
     },
     "b6f508b6d772": {
-      "posts": 1,
+      "posts": 2,
       "cycle": 0,
       "variants_used": [
-        0
+        0,
+        2
       ],
-      "last_posted": "2026-11-12T19:54:00.188035+00:00",
+      "last_posted": "2026-11-29T20:29:43.131592+00:00",
       "failures": 0
     },
     "dcc743e2da26": {
