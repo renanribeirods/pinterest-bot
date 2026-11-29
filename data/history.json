@@ -1080,6 +1080,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737611999922/",
       "title": "5 Ways to Revise Macbeth for AQA GCSE with Mock Essay Lessons",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/f87134e30bd5_c1_v2_ai.jpg"
+    },
+    {
+      "product_id": "837d8185a75b",
+      "variant_id": "837d8185a75b:c1:v2",
+      "published_at": "2026-11-29T12:35:31.382839+00:00",
+      "platform": "tpt",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612005046",
+      "pin_url": "https://www.pinterest.com/pin/982347737612005046/",
+      "title": "Thanksgiving Week Sub Plans: No Prep Personal Finance Lessons on Paychecks and Taxes, Grades 9-12",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/837d8185a75b_c1_v2_ai.jpg"
     }
   ],
   "products": {
@@ -1220,14 +1232,12 @@
       "failures": 0
     },
     "837d8185a75b": {
-      "posts": 3,
-      "cycle": 0,
+      "posts": 4,
+      "cycle": 1,
       "variants_used": [
-        0,
-        1,
         2
       ],
-      "last_posted": "2026-11-26T09:39:26.802767+00:00",
+      "last_posted": "2026-11-29T12:35:31.382839+00:00",
       "failures": 0
     },
     "8271341ae7b8": {
