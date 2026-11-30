@@ -1128,6 +1128,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612030758/",
       "title": "Teaching Resources for Teachers UK: Printable Classroom Resource to Download from Tes",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/10ad8a6b7ee1_c0_v2_ai.jpg"
+    },
+    {
+      "product_id": "dcc743e2da26",
+      "variant_id": "dcc743e2da26:c0:v2",
+      "published_at": "2026-11-30T14:22:47.243799+00:00",
+      "platform": "tpt",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612035261",
+      "pin_url": "https://www.pinterest.com/pin/982347737612035261/",
+      "title": "November Social Studies Activities: No Prep Anachronism Lessons for Middle School",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/dcc743e2da26_c0_v2_ai.jpg"
     }
   ],
   "products": {
@@ -1259,13 +1271,14 @@
       "failures": 0
     },
     "dcc743e2da26": {
-      "posts": 2,
+      "posts": 3,
       "cycle": 0,
       "variants_used": [
         1,
-        0
+        0,
+        2
       ],
-      "last_posted": "2026-11-22T22:47:06.785703+00:00",
+      "last_posted": "2026-11-30T14:22:47.243799+00:00",
       "failures": 0
     },
     "837d8185a75b": {
