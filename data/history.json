@@ -1164,6 +1164,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612056332/",
       "title": "Emergency Sub Plans for Personal Finance Class: Credit and Debt Lessons for Grades 9-12",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/6d474ef5aac1_c0_v2_ai.jpg"
+    },
+    {
+      "product_id": "723f7b09a101",
+      "variant_id": "723f7b09a101:c1:v0",
+      "published_at": "2026-12-01T17:24:59.092178+00:00",
+      "platform": "etsy",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612067826",
+      "pin_url": "https://www.pinterest.com/pin/982347737612067826/",
+      "title": "ADHD Medication Refill Tracker Printable to Never Miss a Prescription Refill Again",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/723f7b09a101_c1_v0_ai.jpg"
     }
   ],
   "products": {
@@ -1392,14 +1404,12 @@
       "failures": 0
     },
     "723f7b09a101": {
-      "posts": 3,
-      "cycle": 0,
+      "posts": 4,
+      "cycle": 1,
       "variants_used": [
-        2,
-        0,
-        1
+        0
       ],
-      "last_posted": "2026-11-19T23:52:36.109029+00:00",
+      "last_posted": "2026-12-01T17:24:59.092178+00:00",
       "failures": 0
     },
     "041058a7bbec": {
