@@ -1140,6 +1140,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612035261/",
       "title": "November Social Studies Activities: No Prep Anachronism Lessons for Middle School",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/dcc743e2da26_c0_v2_ai.jpg"
+    },
+    {
+      "product_id": "86d52312e443",
+      "variant_id": "86d52312e443:c1:v0",
+      "published_at": "2026-12-01T02:00:40.417340+00:00",
+      "platform": "etsy",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612050749",
+      "pin_url": "https://www.pinterest.com/pin/982347737612050749/",
+      "title": "New Year Goal Setting Printable: What's Inside This 6-Page 90-Day Goal Planner",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/86d52312e443_c1_v0_ai.jpg"
     }
   ],
   "products": {
@@ -1390,14 +1402,12 @@
       "failures": 0
     },
     "86d52312e443": {
-      "posts": 3,
-      "cycle": 0,
+      "posts": 4,
+      "cycle": 1,
       "variants_used": [
-        1,
-        2,
         0
       ],
-      "last_posted": "2026-11-26T21:30:26.582997+00:00",
+      "last_posted": "2026-12-01T02:00:40.417340+00:00",
       "failures": 0
     },
     "104fcc5544cd": {
@@ -1569,6 +1579,20 @@
       "failures": 0
     },
     "b8c1d47b60c6": {
+      "posts": 0,
+      "cycle": 0,
+      "variants_used": [],
+      "last_posted": null,
+      "failures": 0
+    },
+    "73427d3d70f6": {
+      "posts": 0,
+      "cycle": 0,
+      "variants_used": [],
+      "last_posted": null,
+      "failures": 0
+    },
+    "4a737584010f": {
       "posts": 0,
       "cycle": 0,
       "variants_used": [],
