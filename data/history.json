@@ -1176,6 +1176,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612067826/",
       "title": "ADHD Medication Refill Tracker Printable to Never Miss a Prescription Refill Again",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/723f7b09a101_c1_v0_ai.jpg"
+    },
+    {
+      "product_id": "50b20cfddc00",
+      "variant_id": "50b20cfddc00:c1:v1",
+      "published_at": "2026-12-01T21:58:04.552209+00:00",
+      "platform": "tes",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612073724",
+      "pin_url": "https://www.pinterest.com/pin/982347737612073724/",
+      "title": "A Level Chemistry Practical Skills for Autumn Term: OCR Pack to Start Spring Prep Early",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/50b20cfddc00_c1_v1_ai.jpg"
     }
   ],
   "products": {
@@ -1209,14 +1221,12 @@
       "failures": 0
     },
     "50b20cfddc00": {
-      "posts": 3,
-      "cycle": 0,
+      "posts": 4,
+      "cycle": 1,
       "variants_used": [
-        0,
-        1,
-        2
+        1
       ],
-      "last_posted": "2026-11-24T14:18:05.438767+00:00",
+      "last_posted": "2026-12-01T21:58:04.552209+00:00",
       "failures": 0
     },
     "fe87e9bcd701": {
