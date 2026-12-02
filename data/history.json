@@ -1188,6 +1188,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612073724/",
       "title": "A Level Chemistry Practical Skills for Autumn Term: OCR Pack to Start Spring Prep Early",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/50b20cfddc00_c1_v1_ai.jpg"
+    },
+    {
+      "product_id": "d48ca4720ab2",
+      "variant_id": "d48ca4720ab2:c0:v2",
+      "published_at": "2026-12-02T10:53:40.604920+00:00",
+      "platform": "tpt",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612086036",
+      "pin_url": "https://www.pinterest.com/pin/982347737612086036/",
+      "title": "English Sub Plans High School: Story Analysis Activities, 5 No Prep Lessons Grades 9-12",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/d48ca4720ab2_c0_v2_ai.jpg"
     }
   ],
   "products": {
@@ -1547,10 +1559,12 @@
       "failures": 0
     },
     "d48ca4720ab2": {
-      "posts": 0,
+      "posts": 1,
       "cycle": 0,
-      "variants_used": [],
-      "last_posted": null,
+      "variants_used": [
+        2
+      ],
+      "last_posted": "2026-12-02T10:53:40.604920+00:00",
       "failures": 0
     },
     "795a4aa572e2": {
