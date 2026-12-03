@@ -1224,6 +1224,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612102358/",
       "title": "Reading Log Printable Book Tracker for Journals and Planners",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/0ce1a2b252a9_c0_v2_ai.jpg"
+    },
+    {
+      "product_id": "104fcc5544cd",
+      "variant_id": "104fcc5544cd:c0:v0",
+      "published_at": "2026-12-03T03:05:38.947670+00:00",
+      "platform": "etsy",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612106898",
+      "pin_url": "https://www.pinterest.com/pin/982347737612106898/",
+      "title": "Christmas Dinner Planner Printable for Stress-Free Holiday Hosting With Just One Oven",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/104fcc5544cd_c0_v0_ai.jpg"
     }
   ],
   "products": {
@@ -1480,13 +1492,14 @@
       "failures": 0
     },
     "104fcc5544cd": {
-      "posts": 2,
+      "posts": 3,
       "cycle": 0,
       "variants_used": [
         1,
-        2
+        2,
+        0
       ],
-      "last_posted": "2026-11-19T08:55:46.219883+00:00",
+      "last_posted": "2026-12-03T03:05:38.947670+00:00",
       "failures": 0
     },
     "ce4b1f06c1f2": {
