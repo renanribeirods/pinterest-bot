@@ -1236,6 +1236,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612106898/",
       "title": "Christmas Dinner Planner Printable for Stress-Free Holiday Hosting With Just One Oven",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/104fcc5544cd_c0_v0_ai.jpg"
+    },
+    {
+      "product_id": "2c49db3b1c8d",
+      "variant_id": "2c49db3b1c8d:c0:v2",
+      "published_at": "2026-12-03T15:03:14.428037+00:00",
+      "platform": "etsy",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612120065",
+      "pin_url": "https://www.pinterest.com/pin/982347737612120065/",
+      "title": "5 Ways to Use an Undated Semester Planner Printable for Class Schedules, Goals and Gifts",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/2c49db3b1c8d_c0_v2_ai.jpg"
     }
   ],
   "products": {
@@ -1647,13 +1659,14 @@
       "failures": 0
     },
     "2c49db3b1c8d": {
-      "posts": 2,
+      "posts": 3,
       "cycle": 0,
       "variants_used": [
         0,
-        1
+        1,
+        2
       ],
-      "last_posted": "2026-11-28T20:07:48.978262+00:00",
+      "last_posted": "2026-12-03T15:03:14.428037+00:00",
       "failures": 0
     },
     "89daa42ddf8d": {
