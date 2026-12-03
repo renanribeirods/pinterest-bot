@@ -1248,6 +1248,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612120065/",
       "title": "5 Ways to Use an Undated Semester Planner Printable for Class Schedules, Goals and Gifts",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/2c49db3b1c8d_c0_v2_ai.jpg"
+    },
+    {
+      "product_id": "274c4c59e009",
+      "variant_id": "274c4c59e009:c0:v1",
+      "published_at": "2026-12-03T19:07:54.767364+00:00",
+      "platform": "etsy",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612125902",
+      "pin_url": "https://www.pinterest.com/pin/982347737612125902/",
+      "title": "Family Packing List Printable, 4 Page Vacation Checklist for Parents, Kids and Travel",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/274c4c59e009_c0_v1_ai.jpg"
     }
   ],
   "products": {
@@ -1552,13 +1564,14 @@
       "failures": 0
     },
     "274c4c59e009": {
-      "posts": 2,
+      "posts": 3,
       "cycle": 0,
       "variants_used": [
         0,
-        2
+        2,
+        1
       ],
-      "last_posted": "2026-11-21T22:26:46.217929+00:00",
+      "last_posted": "2026-12-03T19:07:54.767364+00:00",
       "failures": 0
     },
     "10ad8a6b7ee1": {
