@@ -1284,6 +1284,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612138430/",
       "title": "Macbeth Mock Essay Lessons That Save Planning Time Before GCSE Mocks",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/f87134e30bd5_c1_v1_ai.jpg"
+    },
+    {
+      "product_id": "24c4b5a77fd6",
+      "variant_id": "24c4b5a77fd6:c0:v2",
+      "published_at": "2026-12-04T20:53:59.795557+00:00",
+      "platform": "notion",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612158041",
+      "pin_url": "https://www.pinterest.com/pin/982347737612158041/",
+      "title": "Wedding Photography Business Planner in Notion to Organize Your Off-Season and Holidays",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/24c4b5a77fd6_c0_v2_ai.jpg"
     }
   ],
   "products": {
@@ -1629,12 +1641,13 @@
       "failures": 0
     },
     "24c4b5a77fd6": {
-      "posts": 1,
+      "posts": 2,
       "cycle": 0,
       "variants_used": [
-        0
+        0,
+        2
       ],
-      "last_posted": "2026-11-18T23:38:08.356071+00:00",
+      "last_posted": "2026-12-04T20:53:59.795557+00:00",
       "failures": 0
     },
     "435b340d34e8": {
@@ -1750,6 +1763,20 @@
         2
       ],
       "last_posted": "2026-12-02T22:48:56.251945+00:00",
+      "failures": 0
+    },
+    "739f74541e28": {
+      "posts": 0,
+      "cycle": 0,
+      "variants_used": [],
+      "last_posted": null,
+      "failures": 0
+    },
+    "1c5d266b3e7c": {
+      "posts": 0,
+      "cycle": 0,
+      "variants_used": [],
+      "last_posted": null,
       "failures": 0
     }
   }
