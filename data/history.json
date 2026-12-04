@@ -1260,6 +1260,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612125902/",
       "title": "Family Packing List Printable, 4 Page Vacation Checklist for Parents, Kids and Travel",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/274c4c59e009_c0_v1_ai.jpg"
+    },
+    {
+      "product_id": "8271341ae7b8",
+      "variant_id": "8271341ae7b8:c1:v1",
+      "published_at": "2026-12-04T02:05:13.208314+00:00",
+      "platform": "tpt",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612134875",
+      "pin_url": "https://www.pinterest.com/pin/982347737612134875/",
+      "title": "Thanksgiving Week Sub Plans for High School English: Resume and Email Lessons, No Prep",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/8271341ae7b8_c1_v1_ai.jpg"
     }
   ],
   "products": {
@@ -1409,12 +1421,13 @@
       "failures": 0
     },
     "8271341ae7b8": {
-      "posts": 4,
+      "posts": 5,
       "cycle": 1,
       "variants_used": [
-        2
+        2,
+        1
       ],
-      "last_posted": "2026-11-22T08:01:57.872226+00:00",
+      "last_posted": "2026-12-04T02:05:13.208314+00:00",
       "failures": 0
     },
     "1505fa265b7b": {
