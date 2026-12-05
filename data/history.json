@@ -1320,6 +1320,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612170929/",
       "title": "OCR A Level Chemistry Practical Skills Pack to Save Planning Time and Boost Pupil Confidence",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/50b20cfddc00_c1_v0_ai.jpg"
+    },
+    {
+      "product_id": "556e59cf52f9",
+      "variant_id": "556e59cf52f9:c0:v1",
+      "published_at": "2026-12-05T12:37:47.764285+00:00",
+      "platform": "tpt",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612174746",
+      "pin_url": "https://www.pinterest.com/pin/982347737612174746/",
+      "title": "Personal Finance Activity for High School: No-Prep Budgeting Lesson for Busy Teachers",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/556e59cf52f9_c0_v1_ai.jpg"
     }
   ],
   "products": {
@@ -1401,12 +1413,13 @@
       "failures": 0
     },
     "556e59cf52f9": {
-      "posts": 1,
+      "posts": 2,
       "cycle": 0,
       "variants_used": [
-        0
+        0,
+        1
       ],
-      "last_posted": "2026-11-13T11:34:36.892217+00:00",
+      "last_posted": "2026-12-05T12:37:47.764285+00:00",
       "failures": 0
     },
     "05c0cef78b37": {
