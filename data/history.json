@@ -1308,6 +1308,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612162375/",
       "title": "No Prep Sub Plans for High School Personal Finance: 5 Investing Lessons Ready to Print",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/1505fa265b7b_c0_v1_ai.jpg"
+    },
+    {
+      "product_id": "50b20cfddc00",
+      "variant_id": "50b20cfddc00:c1:v0",
+      "published_at": "2026-12-05T09:06:51.214561+00:00",
+      "platform": "tes",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612170929",
+      "pin_url": "https://www.pinterest.com/pin/982347737612170929/",
+      "title": "OCR A Level Chemistry Practical Skills Pack to Save Planning Time and Boost Pupil Confidence",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/50b20cfddc00_c1_v0_ai.jpg"
     }
   ],
   "products": {
@@ -1341,12 +1353,13 @@
       "failures": 0
     },
     "50b20cfddc00": {
-      "posts": 4,
+      "posts": 5,
       "cycle": 1,
       "variants_used": [
-        1
+        1,
+        0
       ],
-      "last_posted": "2026-12-01T21:58:04.552209+00:00",
+      "last_posted": "2026-12-05T09:06:51.214561+00:00",
       "failures": 0
     },
     "fe87e9bcd701": {
