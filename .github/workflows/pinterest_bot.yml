@@ -1,13 +1,15 @@
 name: Pinterest Bot
 
 on:
-  schedule:
-    # Horários em UTC, minutos "quebrados" para fugir da fila do GitHub no minuto :00
-    # e parecer mais orgânico. Picos do Pinterest: manhã/tarde no Reino Unido e noite nos EUA.
-    - cron: "17 12 * * *"   # 08:17 ET  | 12:17-13:17 UK  -> manhã EUA / almoço UK (TES)
-    - cron: "43 17 * * *"   # 13:43 ET  | 17:43-18:43 UK  -> pico noturno UK / tarde EUA
-    - cron: "11 1 * * *"    # 21:11 ET  | 18:11 PT        -> horário nobre EUA (maior pico)
-    - cron: "37 3 * * *"    # 23:37 ET  | 20:37 PT        -> noite costa oeste EUA
+  # PAUSADO em 2026-12-05: publicação automática desligada a pedido do dono.
+  # Para retomar, descomente o bloco "schedule" abaixo e faça push.
+  # schedule:
+  #   # Horários em UTC, minutos "quebrados" para fugir da fila do GitHub no minuto :00
+  #   # e parecer mais orgânico. Picos do Pinterest: manhã/tarde no Reino Unido e noite nos EUA.
+  #   - cron: "17 12 * * *"   # 08:17 ET  | 12:17-13:17 UK  -> manhã EUA / almoço UK (TES)
+  #   - cron: "43 17 * * *"   # 13:43 ET  | 17:43-18:43 UK  -> pico noturno UK / tarde EUA
+  #   - cron: "11 1 * * *"    # 21:11 ET  | 18:11 PT        -> horário nobre EUA (maior pico)
+  #   - cron: "37 3 * * *"    # 23:37 ET  | 20:37 PT        -> noite costa oeste EUA
   workflow_dispatch:
     inputs:
       dry_run:
