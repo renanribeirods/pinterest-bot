@@ -1332,6 +1332,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612174746/",
       "title": "Personal Finance Activity for High School: No-Prep Budgeting Lesson for Busy Teachers",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/556e59cf52f9_c0_v1_ai.jpg"
+    },
+    {
+      "product_id": "f4bb7c7a77d9",
+      "variant_id": "f4bb7c7a77d9:c0:v2",
+      "published_at": "2026-12-05T20:33:03.821357+00:00",
+      "platform": "etsy",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612187218",
+      "pin_url": "https://www.pinterest.com/pin/982347737612187218/",
+      "title": "Pet Sitter Business Planner Printable | Dog Boarding Capacity and Vaccine Tracker",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/f4bb7c7a77d9_c0_v2_ai.jpg"
     }
   ],
   "products": {
@@ -1534,12 +1546,13 @@
       "failures": 0
     },
     "f4bb7c7a77d9": {
-      "posts": 1,
+      "posts": 2,
       "cycle": 0,
       "variants_used": [
-        0
+        0,
+        2
       ],
-      "last_posted": "2026-11-21T19:21:49.623795+00:00",
+      "last_posted": "2026-12-05T20:33:03.821357+00:00",
       "failures": 0
     },
     "485e4c17f667": {
