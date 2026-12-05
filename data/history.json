@@ -1296,6 +1296,18 @@
       "pin_url": "https://www.pinterest.com/pin/982347737612158041/",
       "title": "Wedding Photography Business Planner in Notion to Organize Your Off-Season and Holidays",
       "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/24c4b5a77fd6_c0_v2_ai.jpg"
+    },
+    {
+      "product_id": "1505fa265b7b",
+      "variant_id": "1505fa265b7b:c0:v1",
+      "published_at": "2026-12-05T00:19:49.322926+00:00",
+      "platform": "tpt",
+      "template": "ai_design",
+      "channel": "webhook",
+      "pin_id": "982347737612162375",
+      "pin_url": "https://www.pinterest.com/pin/982347737612162375/",
+      "title": "No Prep Sub Plans for High School Personal Finance: 5 Investing Lessons Ready to Print",
+      "image_url": "https://raw.githubusercontent.com/renanribeirods/pinterest-bot/pin-assets/pins/1505fa265b7b_c0_v1_ai.jpg"
     }
   ],
   "products": {
@@ -1456,13 +1468,14 @@
       "failures": 0
     },
     "1505fa265b7b": {
-      "posts": 2,
+      "posts": 3,
       "cycle": 0,
       "variants_used": [
         0,
-        2
+        2,
+        1
       ],
-      "last_posted": "2026-11-12T11:48:56.671710+00:00",
+      "last_posted": "2026-12-05T00:19:49.322926+00:00",
       "failures": 0
     },
     "34f28e63d23d": {
